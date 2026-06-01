@@ -1,0 +1,62 @@
+body {
+    background-color: #121212;
+    color: #E0E0E0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1.display-4 {
+    font-weight: 700;
+    color: #2196F3;
+}
+
+.lead {
+    color: #B0BEC5;
+}
+
+.alert {
+    background-color: #1e1e1e;
+    border-left: 5px solid #2196F3;
+    color: #ffffff;
+}
+
+img {
+    max-width: 600px;
+    border: 3px solid #2196F3;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(33, 150, 243, 0.3);
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: #888;
+}
+
+.navbar {
+    background-color: #000 !important;
+    border-bottom: 2px solid #2196F3;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #2196F3 !important;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #2196F3 !important;
+}
+
+.nav-link.text-warning {
+    color: #ffca28 !important;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
